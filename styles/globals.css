@@ -1,0 +1,1517 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  color: #000 !important;
+  background: #fff !important;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  outline: none;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: inherit;
+}
+
+#root,
+#__next {
+  isolation: isolate;
+}
+
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+a {
+  outline: none;
+  text-decoration: none;
+}
+
+li,
+ol,
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ======== start worldpay component styles ======== */
+.alert {
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+
+.alert h4 {
+  margin-top: 0;
+  color: inherit;
+}
+
+.alert .alert-link {
+  font-weight: bold;
+}
+
+.alert > p,
+.alert > ul {
+  margin-bottom: 0;
+}
+
+.alert > p + p {
+  margin-top: 5px;
+}
+
+.alert-dismissable,
+.alert-dismissible {
+  padding-right: 35px;
+}
+
+.alert-dismissable .close,
+.alert-dismissible .close {
+  position: relative;
+  top: -2px;
+  right: -21px;
+  color: inherit;
+}
+
+.alert-success {
+  background-color: #dff0d8;
+  border-color: #d6e9c6;
+  color: #3c763d;
+}
+
+.alert-success hr {
+  border-top-color: #c9e2b3;
+}
+
+.alert-success .alert-link {
+  color: #2b542c;
+}
+
+.alert-info {
+  background-color: #d9edf7;
+  border-color: #bce8f1;
+  color: #31708f;
+}
+
+.alert-info hr {
+  border-top-color: #a6e1ec;
+}
+
+.alert-info .alert-link {
+  color: #245269;
+}
+
+.alert-warning {
+  background-color: #fcf8e3;
+  border-color: #faebcc;
+  color: #8a6d3b;
+}
+
+.alert-warning hr {
+  border-top-color: #f7e1b5;
+}
+
+.alert-warning .alert-link {
+  color: #66512c;
+}
+
+.alert-danger {
+  background-color: #f2dede;
+  border-color: #ebccd1;
+  color: #a94442;
+}
+
+.alert-danger hr {
+  border-top-color: #e4b9c0;
+}
+
+.alert-danger .alert-link {
+  color: #843534;
+}
+
+button:disabled,
+button[disabled] {
+  border: 1px solid #cccccc !important;
+  background-color: #cccccc !important;
+  color: #666666 !important;
+  cursor: not-allowed !important;
+}
+/* ======== End worldpay component styles ======== */
+
+.pretty {
+  display: flex;
+  margin-left: 20px;
+}
+
+.pretty input[type="radio"] {
+  margin-top: 5px;
+  height: 16px;
+  width: 16px;
+}
+
+.pretty input[type="radio"]:checked {
+  accent-color: #0c639a;
+  height: 16px;
+  width: 16px;
+  margin-top: 5px;
+}
+
+.pretty div label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #0c639a;
+  margin-left: 5px;
+}
+
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiAyp8kv8JHgFVrJJLmE0tDMPKhSkFEkm8.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiAyp8kv8JHgFVrJJLmE0tMMPKhSkFEkm8.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiAyp8kv8JHgFVrJJLmE0tCMPKhSkFE.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmv1pVFteOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmv1pVGdeOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmv1pVF9eOYktMqg.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm21lVFteOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm21lVGdeOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm21lVF9eOYktMqg.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiGyp8kv8JHgFVrJJLucXtAOvWDSHFF.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiGyp8kv8JHgFVrJJLufntAOvWDSHFF.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiGyp8kv8JHgFVrJJLucHtAOvWDSA.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmg1hVFteOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmg1hVGdeOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmg1hVF9eOYktMqg.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmr19VFteOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmr19VGdeOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmr19VF9eOYktMqg.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmy15VFteOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmy15VGdeOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLmy15VF9eOYktMqg.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm111VFteOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm111VGdeOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm111VF9eOYktMqg.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm81xVFteOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm81xVGdeOYktMqlap.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiDyp8kv8JHgFVrJJLm81xVF9eOYktMqg.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiGyp8kv8JHgFVrLPTucXtAOvWDSHFF.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiGyp8kv8JHgFVrLPTufntAOvWDSHFF.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiGyp8kv8JHgFVrLPTucHtAOvWDSA.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLFj_Z11lFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLFj_Z1JlFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLFj_Z1xlFd2JQEk.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLDz8Z11lFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLDz8Z1JlFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLDz8Z1xlFd2JQEk.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiEyp8kv8JHgFVrJJbecnFHGPezSQ.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiEyp8kv8JHgFVrJJnecnFHGPezSQ.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiEyp8kv8JHgFVrJJfecnFHGPc.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLGT9Z11lFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLGT9Z1JlFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLGT9Z1xlFd2JQEk.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLEj6Z11lFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLEj6Z1JlFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLCz7Z11lFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLCz7Z1JlFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLCz7Z1xlFd2JQEk.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLDD4Z11lFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLDD4Z1JlFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLDD4Z1xlFd2JQEk.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+/* devanagari */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLBT5Z11lFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0900-097F, U+1CD0-1CF6, U+1CF8-1CF9, U+200C-200D, U+20A8,
+    U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLBT5Z1JlFd2JQEl8qw.woff2)
+    format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/poppins/v20/pxiByp8kv8JHgFVrLBT5Z1xlFd2JQEk.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+
+/* =========== Start All Pages Custom styles =========== */
+/* react responsive modal */
+
+.react-responsive-modal-modal {
+  max-width: 500px !important;
+  width: 100%;
+}
+
+/* Specific to /customer path */
+.path-customer{
+  max-width: 800px !important;
+}
+.path-customer-padding{
+  max-width: 800px !important;
+  padding: 0px !important;
+  border-radius: 5px;
+}
+.search-loader {
+  background-color: #00000047;
+}
+.customModal {
+  max-width: 800px !important;
+  width: 100%;
+  background-color: transparent !important;
+  margin: 50px auto auto !important;
+  padding: 0 !important;
+}
+.react-datepicker-wrapper{
+  width: 100%;
+}
+/* react select custom style */
+.css-b62m3t-container {
+  width: 100%;
+  height: auto;
+  box-shadow: 0 0 6px #0000004f;
+  border-radius: 6px;
+  margin-top: 5px;
+}
+.css-b62m3t-container .css-13cymwt-control .css-hlgwow {
+  padding-left: 0 !important;
+}
+.css-b62m3t-container .css-t3ipsp-control .css-hlgwow {
+  padding-left: 0 !important;
+}
+.css-b62m3t-container .css-1nmdiq5-menu {
+  z-index: 5;
+}
+.css-b62m3t-container
+  .css-1hb7zxy-IndicatorsContainer
+  .css-1u9des2-indicatorSeparator {
+  display: none;
+}
+.css-b62m3t-container .css-1hb7zxy-IndicatorsContainer svg {
+  color: #0c639a;
+}
+
+.css-b62m3t-container .css-13cymwt-control {
+  width: 100%;
+  height: 44px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #00000052;
+  border-radius: 6px;
+  border: none;
+}
+.css-b62m3t-container .css-13cymwt-control .css-1fdsijx-ValueContainer {
+  padding: 0;
+}
+
+.css-b62m3t-container .css-13cymwt-control {
+  padding-left: 8px;
+}
+
+.css-b62m3t-container .css-t3ipsp-control {
+  padding-left: 8px;
+}
+
+.css-b62m3t-container .css-t3ipsp-control .css-1fdsijx-ValueContainer {
+  padding: 0;
+}
+
+.css-b62m3t-container .css-t3ipsp-control {
+  border: none !important;
+  height: 44px;
+  box-shadow: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #00000052;
+}
+
+/* react date picker custom style */
+.react-datepicker__tab-loop .react-datepicker-popper {
+  z-index: 3;
+}
+.react-datepicker-wrapper{
+  width:100%}
+  
+.react-datepicker .react-datepicker__triangle {
+  border-color: #0c639a !important;
+}
+.react-datepicker .react-datepicker__triangle::after {
+  border-bottom-color: #0c639a !important;
+}
+.react-datepicker .react-datepicker__triangle::before {
+  border-bottom-color: #0c639a !important;
+}
+.react-datepicker-wrapper .react-datepicker__input-container {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 6px;
+  position: relative;
+}
+.react-datepicker-wrapper .react-datepicker__input-container::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 22px;
+  height: 24px;
+  background-size: 22px;
+  background-image: url("/date.png");
+}
+.react-datepicker-wrapper .react-datepicker__input-container input {
+  width: 100%;
+  height: 44px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #808080 !important;
+  position: relative;
+  z-index: 2;
+  background-color: transparent;
+  box-shadow: 0 0 6px #0000004f;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+.react-datepicker-wrapper
+  .react-datepicker__input-container
+  .react-datepicker-ignore-onclickoutside {
+  width: 100%;
+  height: 44px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #808080;
+  border-radius: 6px;
+}
+.react-datepicker__week .react-datepicker__day--selected {
+  background-color: #0c639a !important;
+}
+.react-datepicker__week div:hover {
+  background-color: #0c639a !important;
+}
+.react-datepicker button span {
+  border-color: #fff !important;
+}
+.react-datepicker button span::after {
+  border-color: #fff !important;
+}
+.react-datepicker button span::before {
+  border-color: #fff !important;
+}
+.react-datepicker__month-container .react-datepicker__header {
+  background-color: #0c639a;
+  color: #fff !important;
+}
+.react-datepicker__month-container
+  .react-datepicker__header
+  .react-datepicker__day-names
+  div {
+  color: #fff !important;
+}
+.react-datepicker__month-container
+  .react-datepicker__header
+  .react-datepicker__current-month {
+  color: #fff !important;
+}
+
+/*-------------- Start Edit Search date picker styles -------------------*/
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker__tab-loop
+  .react-datepicker-popper {
+  z-index: 3;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker
+  .react-datepicker__triangle {
+  border-color: #0c639a !important;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker
+  .react-datepicker__triangle::after {
+  border-bottom-color: #0c639a !important;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker
+  .react-datepicker__triangle::before {
+  border-bottom-color: #0c639a !important;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker-wrapper
+  .react-datepicker__input-container {
+  width: 100%;
+  background-color: #fff;
+  border-radius: 6px;
+  position: relative;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker-wrapper
+  .react-datepicker__input-container::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 22px;
+  height: 24px;
+  background-size: 22px;
+  background-image: url("/date.png");
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker-wrapper
+  .react-datepicker__input-container
+  input {
+  width: 100%;
+  height: 44px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #808080 !important;
+  position: relative;
+  z-index: 2;
+  background-color: transparent;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border-top-right-radius: 0px !important;
+  border-bottom-right-radius: 0px !important;
+}
+
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker-wrapper
+  .react-datepicker__input-container {
+  border-top-right-radius: 0px !important;
+  border-bottom-right-radius: 0px !important;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker-wrapper
+  .react-datepicker__input-container
+  input {
+  box-shadow: none;
+}
+
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker-wrapper
+  .react-datepicker__input-container
+  .react-datepicker-ignore-onclickoutside {
+  width: 100%;
+  height: 44px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #808080;
+  border-radius: 6px;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker__week
+  .react-datepicker__day--selected {
+  background-color: #0c639a !important;
+}
+.edit-container .field-wrapper .date-field .react-datepicker__week div:hover {
+  background-color: #0c639a !important;
+}
+.edit-container .field-wrapper .date-field .react-datepicker button span {
+  border-color: #fff !important;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker
+  button
+  span::after {
+  border-color: #fff !important;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker
+  button
+  span::before {
+  border-color: #fff !important;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker__month-container
+  .react-datepicker__header {
+  background-color: #0c639a;
+  color: #fff !important;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker__month-container
+  .react-datepicker__header
+  .react-datepicker__day-names
+  div {
+  color: #fff !important;
+}
+.edit-container
+  .field-wrapper
+  .date-field
+  .react-datepicker__month-container
+  .react-datepicker__header
+  .react-datepicker__current-month {
+  color: #fff !important;
+}
+
+.edit-container .field-wrapper .time-field::before {
+  right: 45px;
+}
+/*-------------- End Edit Search date picker styles -------------------*/
+
+.time-field select {
+  appearance: none;
+}
+.time-field::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 25px;
+  height: 25px;
+  background-size: 25px;
+  background-image: url("/time.png");
+}
+
+/* ====== start hover dropdown ===== */
+.hover-dropdown-links::before {
+  content: "";
+  display: block;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 10px solid #f7a04a;
+  position: absolute;
+  top: -8px;
+  left: 55px;
+}
+.hover-dropdown-links ul li {
+  transition: all 0.4s;
+}
+/* ====== end hover dropdown ===== */
+
+.header-container {
+  transition: all 0.4s;
+}
+
+/* ============== start cheap meet and greet parking gatwick ============ */
+.half-round-image::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -70%;
+  width: 500px;
+  height: 500px;
+  background-color: #f68f27;
+  border-radius: 50%;
+}
+/* =========================login==================== */
+ .centralized {
+  width: 60%;
+  margin: 0 auto;
+  height: 100%;
+  position: relative;
+  z-index: 7;
+  overflow-y: scroll;}
+/* =====================end================== */
+.parking-area-container .wrapper .half-round-image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -65%;
+  width: 500px;
+  height: 500px;
+  background-color: #f68f27;
+  border-radius: 50%;
+}
+/* ============== end cheap meet and greet parking gatwick ============ */
+
+/* ============== start gatwick airport meet and greet parking ============ */
+.gatwick-airport-meet-and-greet .half-round-image::before {
+  content: "";
+  position: absolute;
+  top: -35%;
+  right: -70%;
+  width: 500px;
+  height: 500px;
+  background-color: #f68f27;
+  border-radius: 50%;
+}
+
+.gatwick-airport-meet-and-greet .wrapper .half-round-right-image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -65%;
+  width: 500px;
+  height: 500px;
+  background-color: #f68f27;
+  border-radius: 50%;
+}
+/* ============== end gatwick airport meet and greet parking ============ */
+
+.features li {
+  font-size: 14px;
+  padding-left: 22px;
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.features li:last-child {
+  margin-bottom: 0 !important;
+}
+
+.features li::before {
+  content: "";
+  position: absolute;
+  top: 4px;
+  left: 0;
+  width: 15px;
+  height: 15px;
+  background-image: url("/check.png");
+  background-size: 15px;
+}
+
+.edit-height {
+  transition: all 0.4s;
+}
+
+.pretty input[type="radio"] {
+  width: 17px;
+  height: 17px;
+  margin-right: 5px;
+  accent-color: #0c639a;
+}
+
+.form-intro h1 {
+  text-shadow: 0 3px 6px #0000008c;
+}
+/* customize scrollbar */
+.tabs-container::-webkit-scrollbar {
+  width: 0px; /* Width of the scrollbar */
+}
+
+/* Track */
+.tabs-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+/* CustomModal.css */
+/* .custom-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.custom-modal.open {
+  display: flex;
+}
+
+.modal-content {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 80%;
+  max-height: 80%;
+  overflow: auto;
+}
+
+.modal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+} */
+
+/* Add more styles as needed */
+
+/* Handle */
+.tabs-container::-webkit-scrollbar-thumb {
+  background: #0C639A;
+  border-radius: 10px;
+  width: 1px;
+}
+
+/* Handle on hover */
+.tabs-container::-webkit-scrollbar-thumb:hover {
+  background: #F68F27;
+}
+/* ..............end scrollbar............ */
+/* model */
+.react-responsive-modal-closeButton svg{
+ 
+  fill: white;
+  background-color: #0C639A;
+  border-radius: 5px;
+}
+
+/* end model */
+
+/* ----------- start media queries ----------- */
+@media screen and (max-width: 1201px) {
+  .edit-container .field-wrapper .time-field::before {
+    right: 60px;
+    top: 10px;
+  }
+}
+
+@media screen and (max-width: 1081px) {
+  /* ============== start cheap meet and greet parking gatwick ============ */
+  .half-round-image::before {
+    top: 0;
+    right: -32%;
+  }
+  .parking-area-container .wrapper .half-round-image::before {
+    top: 30%;
+    left: -32%;
+  }
+  /* ============== end cheap meet and greet parking gatwick ============ */
+
+  /* ============== start gatwick airport meet and greet parking ============ */
+  .gatwick-airport-meet-and-greet .half-round-image::before {
+    top: 0%;
+    right: -40%;
+  }
+
+  .gatwick-airport-meet-and-greet .wrapper .half-round-right-image::before {
+    top: 15%;
+    left: -45%;
+  }
+  /* ============== end gatwick airport meet and greet parking ============ */
+}
+
+@media screen and (max-width: 993px) {
+  /* ============== start gatwick airport meet and greet parking ============ */
+
+  .gatwick-airport-meet-and-greet .wrapper .half-round-right-image::before {
+    top: 5%;
+    left: -35%;
+  }
+  /* ============== end gatwick airport meet and greet parking ============ */
+  .path-customer {
+    max-width: 90% !important;
+}
+ .path-customer-padding{
+  max-width: 90% !important;
+ }
+}
+
+@media screen and (max-width: 769px) {
+  .edit-container .field-wrapper .time-field::before {
+    right: 50px;
+  }
+
+  /* ============== start cheap meet and greet parking gatwick ============ */
+  .half-round-image::before {
+    top: -11%;
+    right: -50%;
+  }
+
+  .parking-area-container .wrapper .half-round-image::before {
+    top: 25%;
+    left: -40%;
+  }
+  /* ============== end cheap meet and greet parking gatwick ============ */
+}
+
+@media screen and (max-width: 576px) {
+  .time-field::before {
+    top: 36px;
+  }
+
+  /* ============== start cheap meet and greet parking gatwick ============ */
+  .half-round-image::before {
+    top: 0;
+    right: -50%;
+    width: 300px;
+    height: 300px;
+  }
+
+  .parking-area-container .wrapper .half-round-image::before {
+    top: 40%;
+    left: -40%;
+    width: 300px;
+    height: 300px;
+  }
+  /* ============== end cheap meet and greet parking gatwick ============ */
+
+  /* ============== start gatwick airport meet and greet parking ============ */
+  .gatwick-airport-meet-and-greet .half-round-image::before {
+    top: -10%;
+    right: -50%;
+    width: 400px;
+    height: 400px;
+  }
+
+  .gatwick-airport-meet-and-greet .wrapper .half-round-right-image::before {
+    top: 12%;
+    left: -50%;
+    width: 400px;
+    height: 400px;
+  }
+  /* ============== end gatwick airport meet and greet parking ============ */
+}
+
+@media screen and (max-width: 481px) {
+  .edit-container
+    .field-wrapper
+    .date-field
+    .react-datepicker-wrapper
+    .react-datepicker__input-container
+    .react-datepicker-ignore-onclickoutside {
+    font-size: 10px;
+  }
+
+  .edit-container
+    .field-wrapper
+    .date-field
+    .react-datepicker-wrapper
+    .react-datepicker__input-container
+    input {
+    font-size: 10px;
+  }
+  .edit-container .field-wrapper .time-field::before {
+    right: 48px;
+  }
+
+}
+@media screen and (max-width: 401px) {
+  /* ============== start cheap meet and greet parking gatwick ============ */
+  .half-round-image::before {
+    right: -60%;
+  }
+
+  .parking-area-container .wrapper .half-round-image::before {
+    top: 20%;
+    left: -55%;
+  }
+  /* ============== end cheap meet and greet parking gatwick ============ */
+
+  /* ============== start gatwick airport meet and greet parking ============ */
+  .gatwick-airport-meet-and-greet .half-round-image::before {
+    top: -20%;
+    right: -60%;
+  }
+
+  .gatwick-airport-meet-and-greet .wrapper .half-round-right-image::before {
+    top: 5%;
+    left: -65%;
+  }
+  /* ============== end gatwick airport meet and greet parking ============ */
+}
+@media screen and (max-width: 351px) {
+  /* ============== start cheap meet and greet parking gatwick ============ */
+  .half-round-image::before {
+    top: -30%;
+  }
+  /* ============== end cheap meet and greet parking gatwick ============ */
+}
+
+/* ----------- end media queries ----------- */
+/* =========== End All Pages Custom styles =========== */

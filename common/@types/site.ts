@@ -1,0 +1,30 @@
+import { TalksolutionObject } from "./talksolution";
+import { StripeObject } from "./stripeObject";
+import { WorldpayObject } from "./worldpayObject";
+import { PaypalObject } from "./paypalObject";
+import { TakepaymentObject } from "./takepayment";
+import { TrustpaymentObject } from "./trustpayment";
+import { RevoluteObject } from "./revolute";
+
+export type SiteObject = {
+  id: number;
+  title: string;
+  name: string;
+  address: string;
+  town: string;
+  postcode: string;
+  phone: string;
+  url: string;
+  intro: string;
+  email: string;
+  primary_color: string;
+  secondary_color: string;
+  logo: string;
+  talksolution: TalksolutionObject;
+  stripe: StripeObject;
+  worldpay: WorldpayObject;
+  takepayment: TakepaymentObject;
+  paypal: PaypalObject;
+  trustpayment: TrustpaymentObject;
+  revolut: RevoluteObject;
+};
